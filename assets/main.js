@@ -45,3 +45,52 @@ function renderEvents(){
 
 renderFilters();
 renderEvents();
+
+
+// ===== LÓGICA DO CARROSSEL AUTOMÁTICO DE DEPOIMENTOS =====
+const slides = document.querySelectorAll('.carousel-slide');
+const prevBtn = document.getElementById('prevQuote');
+const nextBtn = document.getElementById('nextQuote');
+let currentSlide = 0;
+let carouselTimer;
+
+function showSlide(index) {
+  // Esconde o slide atual retirando a classe active
+  slides[currentSlide].classList.remove('active');
+  // Calcula o próximo índice de forma circular (recomeça no 0 se estourar o limite)
+  currentSlide = (index + slides.length) % slides.length;
+  // Mostra o novo slide adicionando a classe active
+  slides[currentSlide].classList.add('active');
+}
+
+function nextSlide() {
+  showSlide(currentSlide + 1);
+}
+
+function prevSlide() {
+  showSlide(currentSlide - 1);
+}
+
+function resetTimer() {
+  clearInterval(carouselTimer);
+  // Define o tempo de troca automática (5000ms = 5 segundos)
+  carouselTimer = setInterval(nextSlide, 5000); 
+}
+
+// Inicializa o carrossel apenas se existirem slides na página
+if (slides.length > 0) {
+  resetTimer();
+
+  // Atribui os eventos de clique nos botões manuais
+  if (prevBtn && nextBtn) {
+    prevBtn.addEventListener('click', () => {
+      prevSlide();
+      resetTimer(); // Reinicia o contador para evitar que mude logo em seguida
+    });
+
+    nextBtn.addEventListener('click', () => {
+      nextSlide();
+      resetTimer(); // Reinicia o contador
+    });
+  }
+}
