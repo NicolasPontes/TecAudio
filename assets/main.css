@@ -78,7 +78,7 @@ header {
   border-bottom: 1px solid var(--hairline);
 }
 .nav { display: flex; align-items: center; justify-content: space-between; height: 74px; }
-.logo { display: flex; align-items: center; gap: 9px; font-family: var(--font-display); font-weight: 700; font-size: 19px; color: var(--ink); }
+.logo { display: flex; align-items: center; gap: 5px; font-family: var(--font-display); font-weight: 700; font-size: 19px; color: var(--ink); margin-top: 10px; }
 .logo-mark { display: flex; color: var(--blue); }
 .logo b { color: var(--blue); }
 .navlinks { display: flex; gap: 34px; }
