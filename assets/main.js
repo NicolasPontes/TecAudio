@@ -2,12 +2,12 @@
 // "photo" pode ser uma URL de imagem real (ex: "assets/fotos/evento1.jpg") — se deixar vazio,
 // o card mostra um ícone técnico no lugar da foto.
 const eventsData = [
-  { title:"Casamento Ana & Rafael", type:"Casamento", location:"Sorocaba/SP", photo:"", description:"Sonorização de cerimônia ao ar livre e festa com line array duplo e IEM para banda ao vivo." },
-  { title:"Formatura Medicina UNISO", type:"Formatura", location:"Sorocaba/SP", photo:"", description:"PA completo para 1.200 pessoas, microfonia de palco e transmissão de áudio para telão." },
-  { title:"Congresso Regional de Saúde", type:"Corporativo", location:"Sorocaba/SP", photo:"", description:"Mesa digital, tradução simultânea e sonorização para 3 salas simultâneas de palestras." },
-  { title:"Festival de Inverno", type:"Show", location:"Votorantim/SP", photo:"", description:"Estrutura de palco, line array de longo alcance e monitoração para 4 bandas no mesmo palco." },
-  { title:"Aniversário de 15 anos", type:"Festa", location:"Itu/SP", photo:"", description:"Iluminação cênica, pista de dança e sonorização ambiente com DJ convidado." },
-  { title:"Feira de Negócios", type:"Corporativo", location:"Sorocaba/SP", photo:"", description:"Sistema de som distribuído para stands e palco principal com locução ao vivo." },
+  { title:"Festa de Casamento", type:"Casamento", location:"Sorocaba/SP", photo:"./assets/imgs/Casamentos.jpeg", description:"Sonorização para festa com line array duplo e IEM para banda ao vivo." },
+  { title:"Cerimônia ao Ar Livre", type:"Casamento", location:"Sorocaba/SP", photo:"./assets/imgs/Cerimonia.jpeg", description:"Sonorazação para cerimônia ao ar livre." },
+  { title:"Eventos Religiosos", type:"Corporativo", location:"Sorocaba/SP", photo:"./assets/imgs/Eventos Religiosos.jpeg", description:"Mesa digital, sonorização para 1000 pessoas e transmissão de áudio para internet." },
+  { title:"Evento Lançamento Marca Purissima", type:"Corporativo", location:"São Paulo/SP", photo:"./assets/imgs/Corporativo.jpeg", description:"Sistema de som para evento de lançamento de marca Purissima." },
+  { title:"Projetos e Instalações", type:"Projetos", location:"Votorantim/SP", photo:"./assets/imgs/Projeto e instalacoes.jpeg", description:"Projeto e instalação de igreja em Votorantim/SP." },
+  { title:"Festa Junina Uirapuru", type:"Corporativo", location:"Sorocaba/SP", photo:"./assets/imgs/Festa Juninda Uirapuru.jpeg", description:"Sistema de som distribuído para festa festa junina do Uirapuru." },
 ];
 
 const categories = ["Todos", ...new Set(eventsData.map(e => e.type))];
